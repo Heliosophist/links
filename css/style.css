@@ -325,12 +325,12 @@ ul li {
 	src:url('../fonts/open-sans-v34-vietnamese_latin-ext_latin_hebrew_greek-ext_greek_cyrillic-ext_cyrillic-800.woff2') format('woff2');
 }
 .mubi-custom {
-    background-color: ##001489;
+    background-color: #001489;
     color: #ffffff;
     border-color: #ffffff;
 }
 
 .mubi-custom:hover {
     background-color: #C13584;
-    color: #FFD700;
+    color: #ffffff;
 }
