@@ -334,3 +334,13 @@ ul li {
     background-color: #001489;
     color: #ffffff;
 }
+.ICM-custom {
+    background-color: #313131;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.ICM-custom:hover {
+    background-color: #313131;
+    color: #ffffff;
+}
